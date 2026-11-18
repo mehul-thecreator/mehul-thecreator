@@ -9,7 +9,7 @@
 - 🔭 I’m currently working on a project  
   
 
-- 🌱 I’m currently learning Computational Methods.  
+- 🌱 I’m currently learning Computational Methods and LTSpice simulation software.  
   
 
 - ❓ Ask me about anything related to Robotics  
